@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matheus Bayer — Links</title>
+<meta name="description" content="Links de Matheus Bayer da Silva Olszewski: WhatsApp, GitHub, LinkedIn, artigos científicos e produtos. Professor de robótica, IA, programação e tecnologia.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Verdana,Geneva,system-ui,sans-serif;color:#e8eef7;background:linear-gradient(160deg,#070d1a,#0b1220 40%,#14213d 75%,#1d3557);background-size:200% 200%;animation:grad 18s ease infinite;min-height:100vh}
+@keyframes grad{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+#bg{position:fixed;inset:0;z-index:-1}
+main{max-width:560px;margin:0 auto;padding:44px 20px 60px;text-align:center}
+.avatar{width:140px;height:140px;border-radius:50%;object-fit:cover;border:5px solid #38bdf8;box-shadow:0 0 0 6px rgba(56,189,248,.25),0 18px 40px rgba(0,0,0,.45);animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+h1{font-size:26px;margin:20px 0 4px}
+.role{color:#a9b8cc;margin:0 0 8px;line-height:1.6}
+.badges span{display:inline-block;margin:4px;padding:5px 12px;border:2px solid #38bdf8;border-radius:999px;font-size:13px}
+.links{margin-top:28px;display:flex;flex-direction:column;gap:14px}
+.links a{display:flex;align-items:center;gap:14px;background:rgba(19,28,46,.88);border:2px solid rgba(56,189,248,.5);color:#e8eef7;text-decoration:none;font-weight:bold;font-size:17px;padding:17px 20px;border-radius:16px;transition:all .2s;text-align:left}
+.links a:hover{transform:translateY(-3px) scale(1.02);border-color:#38bdf8;box-shadow:0 14px 34px rgba(56,189,248,.3)}
+.links a:focus-visible{outline:4px solid #38bdf8;outline-offset:3px}
+.links .ico{font-size:26px}
+.links small{display:block;color:#a9b8cc;font-weight:normal;font-size:13px;margin-top:2px}
+.whats{background:linear-gradient(90deg,#128c4a,#25d366)!important;border-color:#25d366!important;color:#fff!important}
+.whats small{color:#eafff2!important}
+footer{color:#a9b8cc;margin-top:36px;font-size:13px;line-height:1.7}
+@media (prefers-reduced-motion:reduce){#bg{display:none}body,.avatar{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<main>
+<img class="avatar" src="foto-matheus.jpg" alt="Foto profissional de Matheus Bayer da Silva Olszewski">
+<h1>Matheus Bayer</h1>
+<p class="role">Professor de robótica, inteligência artificial,<br>programação e tecnologia · Ibaiti-PR</p>
+<div class="badges"><span>🤖 Robótica</span><span>🐍 Python</span><span>🧠 IA</span><span>📚 Artigos</span></div>
+<nav class="links" aria-label="Links de Matheus Bayer">
+<a class="whats" href="https://wa.me/5543998245660?text=Ol%C3%A1%20Matheus!%20Vim%20pelo%20seu%20link%20da%20bio." target="_blank" rel="noopener"><span class="ico">💬</span><span>WhatsApp<small>Fala comigo direto: (43) 99824-5660</small></span></a>
+<a href="https://mattheusbayer.github.io/artigo-saude-mental-escolar/" target="_blank" rel="noopener"><span class="ico">🧠</span><span>Artigo: Robótica e saúde mental escolar<small>Site acessível com narração por voz</small></span></a>
+<a href="https://mattheusbayer.github.io/artigo-acessibilidade-digital/" target="_blank" rel="noopener"><span class="ico">♿</span><span>Artigo: Acessibilidade digital<small>Site acessível com narração por voz</small></span></a>
+<a href="https://github.com/mattheusbayer" target="_blank" rel="noopener"><span class="ico">💻</span><span>GitHub<small>github.com/mattheusbayer</small></span></a>
+<a href="https://www.linkedin.com/in/matheus-bayer-da-silva-olszewski-915447232/" target="_blank" rel="noopener"><span class="ico">💼</span><span>LinkedIn<small>Perfil profissional e publicações</small></span></a>
+<a href="https://www.instagram.com/bayer.digital/" target="_blank" rel="noopener"><span class="ico">📸</span><span>@bayer.digital<small>Tecnologia, novidades e robótica</small></span></a>
+<a href="https://matheusbayer04.hotmart.host/10-projetos-de-robotica-para-comecar-planilha-tutoriais-348c1162-79b1-48d7-af3a-e1753e8a08d5" target="_blank" rel="noopener"><span class="ico">🤖</span><span>10 Projetos de Robótica<small>Planilha + tutoriais com Arduino</small></span></a>
+<a href="mailto:matheusbayer04@gmail.com"><span class="ico">✉️</span><span>E-mail<small>matheusbayer04@gmail.com</small></span></a>
+</nav>
+<footer>Matheus Bayer da Silva Olszewski<br>Robótica · Programação · IA · Tecnologia</footer>
+</main>
+<script>
+(function(){const c=document.getElementById('bg'),x=c.getContext('2d');let W,H,pts=[];
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function resize(){W=c.width=innerWidth;H=c.height=innerHeight;const n=Math.min(80,Math.floor(W*H/18000));pts=[];
+for(let i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45});}
+resize();addEventListener('resize',resize);
+let mx=-999,my=-999;addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;});
+function frame(){x.clearRect(0,0,W,H);
+for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<130&&d>0){p.x+=dx/d*1.1;p.y+=dy/d*1.1;}
+x.beginPath();x.arc(p.x,p.y,2,0,7);x.fillStyle='rgba(56,189,248,.85)';x.fill();}
+for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+if(d<130){x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.strokeStyle='rgba(56,189,248,'+(0.28*(1-d/130))+')';x.stroke();}}
+requestAnimationFrame(frame);}
+if(!reduced)frame();})();
+</script>
+</body>
+</html>
