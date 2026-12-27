@@ -2,165 +2,387 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Matheus Bayer — Links</title>
 <meta name="description" content="Professor de robótica, IA e programação em Ibaiti-PR. Produtos, jogos retrô grátis, artigos científicos e contatos de Matheus Bayer.">
 <meta property="og:title" content="Matheus Bayer — Links">
 <meta property="og:description" content="Produtos, jogos retrô grátis, artigos científicos e contatos.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="foto-matheus.jpg">
+<meta name="theme-color" content="#070d1a">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0a1120;--card:#141f36;--card2:#182642;--line:rgba(56,189,248,.35);--txt:#eef3fb;--mut:#a9b8cc;--acc:#38bdf8;--grn:#25d366}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--txt);background:radial-gradient(900px 500px at 50% -10%,#1d3557 0%,var(--bg) 60%);min-height:100vh;-webkit-tap-highlight-color:transparent}
-main{max-width:600px;margin:0 auto;padding:36px 18px 44px}
-header{text-align:center;margin-bottom:22px}
-.avatar{width:118px;height:118px;border-radius:30%;object-fit:cover;border:4px solid var(--acc);box-shadow:0 14px 34px rgba(0,0,0,.45)}
-h1{font-size:clamp(26px,6vw,34px);letter-spacing:-.02em;margin:14px 0 4px}
-.role{color:var(--mut);font-size:15.5px;line-height:1.5}
-h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:28px 4px 10px}
-a.card{display:flex;align-items:center;gap:14px;background:var(--card);border:1.5px solid var(--line);border-radius:18px;color:var(--txt);text-decoration:none;padding:15px 17px;min-height:64px;margin-bottom:10px;transition:transform .15s,border-color .15s,background .15s}
-a.card:hover,a.card:focus-visible{border-color:var(--acc);background:var(--card2);transform:translateY(-2px)}
-a.card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.ico{font-size:27px;flex:0 0 auto;width:38px;text-align:center}
-.t{flex:1;min-width:0}
-.t b{display:block;font-size:16.5px;line-height:1.3}
-.t small{display:block;color:var(--mut);font-size:13.5px;line-height:1.4;margin-top:2px}
-.price{flex:0 0 auto;background:rgba(56,189,248,.16);color:#7dd3fc;font-weight:700;font-size:14px;padding:6px 11px;border-radius:999px;white-space:nowrap}
-.arrow{flex:0 0 auto;color:var(--mut);font-size:20px}
-a.whats{background:linear-gradient(90deg,#128c4a,var(--grn));border-color:var(--grn);color:#fff}
-a.whats small{color:#eafff2}
-a.whats .arrow{color:#fff}
-a.arcade{background:linear-gradient(120deg,#2b1055,#7597de 130%);border-color:#a78bfa}
-a.arcade small{color:#e6e0ff}
-a.arcade .price{background:rgba(255,255,255,.2);color:#fff}
-.game{display:flex;align-items:center;gap:12px;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:10px}
-.game .ico{font-size:25px;width:34px}
-.game .t b{font-size:16px}
-.btn{flex:0 0 auto;text-decoration:none;font-weight:700;font-size:14.5px;padding:12px 16px;border-radius:12px;min-height:48px;display:inline-flex;align-items:center}
-.btn.play{background:var(--acc);color:#04263b}
-.btn.apk{background:transparent;color:var(--mut);border:1.5px solid var(--line)}
-.btn:hover,.btn:focus-visible{filter:brightness(1.12)}
-.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.grid a.card{margin-bottom:0;flex-direction:column;align-items:flex-start;gap:8px;padding:16px}
-.grid .ico{width:auto}
-.grid .t b{font-size:15.5px}
-.note{color:var(--mut);font-size:13.5px;margin:0 4px 10px;line-height:1.5}
-@media (max-width:400px){
-  .game{flex-wrap:wrap}
-  .game .t{flex:1 1 calc(100% - 50px)}
-  .btn.play{flex:1;justify-content:center}
-  .grid{grid-template-columns:1fr 1fr}
-  .t b{font-size:15.5px}
+:root{
+  --bg:#070d1a;--txt:#f2f6fd;--mut:#b3c2d8;--acc:#38bdf8;--acc2:#a78bfa;--grn:#25d366;
+  --glass:rgba(20,32,56,.72);--glass2:rgba(28,44,74,.85);--line:rgba(125,211,252,.28);
+  --r:20px;
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--txt);background:var(--bg);min-height:100dvh;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+/* Fundo aurora animado (só transform/opacity) */
+.aurora{position:fixed;inset:-20%;z-index:-3;pointer-events:none;background:
+  radial-gradient(42% 34% at 22% 18%,rgba(56,189,248,.34),transparent 70%),
+  radial-gradient(38% 32% at 82% 12%,rgba(167,139,250,.30),transparent 70%),
+  radial-gradient(46% 38% at 55% 88%,rgba(37,211,102,.16),transparent 70%),
+  radial-gradient(30% 26% at 90% 70%,rgba(56,189,248,.18),transparent 70%);
+  animation:aurora 22s ease-in-out infinite alternate}
+@keyframes aurora{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(2%,2%,0) scale(1.08)}}
+/* Grade de pontos tecnológica */
+.dots{position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(rgba(125,211,252,.16) 1px,transparent 1.4px);background-size:26px 26px;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 78%);mask-image:linear-gradient(180deg,#000 0%,transparent 78%)}
+#circuito{position:fixed;inset:0;z-index:-1;pointer-events:none}
+main{max-width:640px;margin:0 auto;padding:34px 18px calc(46px + env(safe-area-inset-bottom))}
+/* Entrada suave das seções */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+/* Topo */
+.topo{display:flex;justify-content:flex-end;margin-bottom:6px}
+.share{display:inline-flex;align-items:center;gap:7px;min-height:48px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--glass);color:var(--txt);font:inherit;font-size:14.5px;font-weight:700;cursor:pointer;transition:transform .15s,border-color .15s}
+.share:active{transform:scale(.96)}
+.share:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{text-align:center;margin-bottom:20px}
+.avatar-wrap{position:relative;width:126px;height:126px;margin:0 auto}
+.avatar-wrap::before{content:"";position:absolute;inset:-7px;border-radius:34%;background:conic-gradient(from 0deg,var(--acc),var(--acc2),var(--grn),var(--acc));animation:gira 7s linear infinite;opacity:.9}
+@keyframes gira{to{transform:rotate(360deg)}}
+.avatar{position:relative;width:126px;height:126px;border-radius:30%;object-fit:cover;border:4px solid #0b1526;display:block}
+h1{font-size:clamp(30px,7vw,40px);font-weight:850;letter-spacing:-.03em;margin:16px 0 4px;
+  background:linear-gradient(92deg,#fff 20%,#7dd3fc 55%,#c4b5fd 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){h1{color:#fff;background:none}}
+.role{color:var(--mut);font-size:16px;line-height:1.5}
+.selinhos{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:13px}
+.selinhos span{font-size:13px;font-weight:700;color:#bae6fd;background:rgba(56,189,248,.12);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+/* Barra de atalhos fixa (único vidro real) */
+nav.atalhos{position:sticky;top:calc(8px + env(safe-area-inset-top));z-index:10;display:flex;gap:6px;justify-content:center;
+  padding:7px;border-radius:999px;border:1.5px solid var(--line);background:rgba(10,18,34,.78);margin-bottom:8px}
+@supports (backdrop-filter:blur(12px)){nav.atalhos{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}}
+nav.atalhos a{flex:1;text-align:center;text-decoration:none;color:var(--mut);font-size:14px;font-weight:750;padding:11px 4px;border-radius:999px;min-height:48px;display:flex;align-items:center;justify-content:center;transition:background .18s,color .18s}
+nav.atalhos a.ativo{background:linear-gradient(90deg,rgba(56,189,248,.30),rgba(167,139,250,.30));color:#fff}
+nav.atalhos a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+section{scroll-margin-top:calc(92px + env(safe-area-inset-top))}
+h2{font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:#7dd3fc;margin:30px 4px 11px;display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+/* Cards vidro falso + spotlight */
+a.card{position:relative;display:flex;align-items:center;gap:14px;background:var(--glass);border:1.5px solid var(--line);
+  border-radius:var(--r);color:var(--txt);text-decoration:none;padding:15px 17px;min-height:66px;margin-bottom:11px;overflow:hidden;
+  box-shadow:0 10px 26px rgba(0,0,0,.32);transition:transform .16s ease,border-color .16s ease,background .16s ease}
+a.card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;
+  background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(125,211,252,.20),transparent 65%)}
+a.card:hover,a.card:focus-visible{border-color:var(--acc);background:var(--glass2);transform:translateY(-2px)}
+a.card:hover::before,a.card:focus-visible::before{opacity:1}
+a.card:active{transform:scale(.98)}
+a.card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ico{font-size:27px;flex:0 0 auto;width:46px;height:46px;display:flex;align-items:center;justify-content:center;border-radius:14px;
+  background:rgba(56,189,248,.12);border:1px solid var(--line)}
+.t{flex:1;min-width:0;position:relative}
+.t b{display:block;font-size:16.5px;line-height:1.3}
+.t small{display:block;color:var(--mut);font-size:13.5px;line-height:1.42;margin-top:2px}
+.price{flex:0 0 auto;position:relative;background:linear-gradient(90deg,rgba(56,189,248,.28),rgba(167,139,250,.28));
+  color:#e0f2fe;font-weight:800;font-size:14.5px;padding:7px 12px;border-radius:999px;white-space:nowrap;border:1px solid var(--line)}
+.arrow{flex:0 0 auto;color:var(--mut);font-size:21px;position:relative;transition:transform .16s}
+a.card:hover .arrow{transform:translateX(3px)}
+/* WhatsApp destaque com pulso discreto */
+a.whats{background:linear-gradient(95deg,#075e2c,#0a7a3a 55%,#0b7a3a);border-color:rgba(37,211,102,.8);color:#fff;overflow:visible}
+a.whats::after{content:"";position:absolute;inset:-1.5px;border-radius:var(--r);border:2px solid rgba(37,211,102,.55);pointer-events:none;animation:pulso 2.6s ease-in-out infinite}
+@keyframes pulso{0%,100%{opacity:.9;transform:scale(1)}50%{opacity:0;transform:scale(1.035)}}
+a.whats small{color:#eafff2}
+a.whats .ico{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.35)}
+a.whats .arrow{color:#fff}
+/* Arcade destaque animado */
+a.arcade{background:linear-gradient(120deg,#241047,#3b1d7a 55%,#155e8a 130%);border-color:rgba(167,139,250,.75)}
+a.arcade::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(180deg,rgba(255,255,255,.045) 0 2px,transparent 2px 5px)}
+a.arcade small{color:#e6e0ff}
+a.arcade .ico{background:rgba(167,139,250,.22);border-color:rgba(167,139,250,.55);animation:flutua 2.8s ease-in-out infinite}
+@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+a.arcade .price{background:rgba(255,255,255,.18);color:#fff}
+.badge{display:inline-block;font-size:11px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;color:#1c1033;
+  background:linear-gradient(90deg,#fbbf24,#f472b6);padding:3px 9px;border-radius:999px;margin-bottom:5px}
+/* Jogos */
+.game{position:relative;display:flex;align-items:center;gap:12px;background:var(--glass);border:1.5px solid var(--line);
+  border-radius:var(--r);padding:12px 14px;margin-bottom:11px;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.game .ico{width:42px;height:42px;font-size:23px}
+.game .t b{font-size:16px}
+.btn{flex:0 0 auto;text-decoration:none;font-weight:800;font-size:14.5px;padding:12px 16px;border-radius:13px;min-height:48px;
+  display:inline-flex;align-items:center;transition:transform .14s,filter .14s}
+.btn.play{background:linear-gradient(90deg,#38bdf8,#818cf8);color:#04182b}
+.btn.apk{background:transparent;color:var(--mut);border:1.5px solid var(--line)}
+.btn:hover,.btn:focus-visible{filter:brightness(1.13)}
+.btn:active{transform:scale(.96)}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* Contatos bento */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.grid a.card{margin-bottom:0;flex-direction:column;align-items:flex-start;gap:9px;padding:16px;min-height:118px}
+.mailrow a.card{flex-direction:row;align-items:center;min-height:66px}
+.grid .t b{font-size:15.5px}
+.mailrow{display:flex;gap:11px;grid-column:1/-1}
+.mailrow a.card{flex:1;margin-bottom:0}
+.copy{flex:0 0 auto;min-width:56px;min-height:66px;border-radius:var(--r);border:1.5px solid var(--line);background:var(--glass);
+  color:#bae6fd;font:inherit;font-size:13px;font-weight:800;cursor:pointer;padding:8px;transition:transform .14s,border-color .14s}
+.copy:active{transform:scale(.95)}
+.copy:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.note{color:var(--mut);font-size:13.5px;margin:0 4px 11px;line-height:1.5}
+footer{text-align:center;color:var(--mut);font-size:13px;margin-top:34px;line-height:1.6}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,16px);z-index:30;
+  background:#0f2a1c;color:#d1fae5;border:1.5px solid rgba(37,211,102,.7);font-size:14.5px;font-weight:750;
+  padding:13px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (min-width:900px){
+  main{max-width:760px}
+  .produtos{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+  .produtos a.card{margin-bottom:0}
+  .produtos a.card:first-child{grid-column:1/-1}
+}
+@media (max-width:420px){
+  .game{flex-wrap:wrap}
+  .game .t{flex:1 1 calc(100% - 58px)}
+  .btn.play{flex:1;justify-content:center}
+  .t b{font-size:15.5px}
+  nav.atalhos a{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+@media (prefers-reduced-transparency:reduce){
+  a.card,.game,.copy,.share{background:#142038}
+  nav.atalhos{background:#0a1222;backdrop-filter:none;-webkit-backdrop-filter:none}
+}
 </style>
 </head>
 <body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="dots" aria-hidden="true"></div>
+<canvas id="circuito" aria-hidden="true"></canvas>
 <main>
-<header>
-<img class="avatar" src="foto-matheus.jpg" alt="Foto profissional de Matheus Bayer da Silva Olszewski" width="118" height="118">
+<div class="topo">
+<button class="share" id="compartilhar" type="button" aria-label="Compartilhar esta página">↗ Compartilhar</button>
+</div>
+<header class="reveal">
+<div class="avatar-wrap"><img class="avatar" src="foto-matheus.jpg" alt="Foto profissional de Matheus Bayer da Silva Olszewski" width="126" height="126"></div>
 <h1>Matheus Bayer</h1>
 <p class="role">Professor de robótica, IA e programação · Ibaiti-PR</p>
+<div class="selinhos" aria-hidden="true"><span>🤖 Robótica</span><span>🧠 IA</span><span>💻 Python</span><span>🕹️ Jogos</span></div>
 </header>
 
-<a class="card whats" href="https://wa.me/5543998245660?text=Ol%C3%A1%20Matheus!%20Vim%20pelo%20seu%20link%20da%20bio." target="_blank" rel="noopener">
+<nav class="atalhos" aria-label="Ir para a seção">
+<a href="#produtos">Produtos</a>
+<a href="#jogos">Jogos</a>
+<a href="#artigos">Artigos</a>
+<a href="#contato">Contato</a>
+</nav>
+
+<section id="contato-rapido" aria-label="Contato rápido">
+<a class="card whats reveal" href="https://wa.me/5543998245660?text=Ol%C3%A1%20Matheus!%20Vim%20pelo%20seu%20link%20da%20bio." target="_blank" rel="noopener">
 <span class="ico">💬</span>
 <span class="t"><b>Falar comigo no WhatsApp</b><small>(43) 99824-5660</small></span>
 <span class="arrow">›</span>
 </a>
+</section>
 
+<section id="produtos">
 <h2>Meus produtos</h2>
-<a class="card" href="https://matheusbayer04.hotmart.host/10-projetos-de-robotica-para-comecar-planilha-tutoriais-348c1162-79b1-48d7-af3a-e1753e8a08d5" target="_blank" rel="noopener">
+<div class="produtos">
+<a class="card reveal" href="https://matheusbayer04.hotmart.host/10-projetos-de-robotica-para-comecar-planilha-tutoriais-348c1162-79b1-48d7-af3a-e1753e8a08d5" target="_blank" rel="noopener">
 <span class="ico">🤖</span>
 <span class="t"><b>10 Projetos de Robótica</b><small>Planilha + tutoriais passo a passo com Arduino</small></span>
 <span class="price">R$ 47</span>
 </a>
-<a class="card" href="https://go.hotmart.com/T109068837N" target="_blank" rel="noopener">
+<a class="card reveal" href="https://go.hotmart.com/T109068837N" target="_blank" rel="noopener">
 <span class="ico">🪄</span>
 <span class="t"><b>Livro de Colorir: Escola de Magia</b><small>30 desenhos em PDF para imprimir em casa</small></span>
 <span class="price">R$ 19,90</span>
 </a>
-<a class="card" href="https://go.hotmart.com/F109068895Q" target="_blank" rel="noopener">
+<a class="card reveal" href="https://go.hotmart.com/F109068895Q" target="_blank" rel="noopener">
 <span class="ico">🤖</span>
 <span class="t"><b>Livro de Colorir: Robôs Fofos</b><small>30 desenhos em PDF para imprimir em casa</small></span>
 <span class="price">R$ 19,90</span>
 </a>
-<a class="card" href="https://go.hotmart.com/L109068947Q" target="_blank" rel="noopener">
+<a class="card reveal" href="https://go.hotmart.com/L109068947Q" target="_blank" rel="noopener">
 <span class="ico">🐻</span>
 <span class="t"><b>Livro de Colorir: Animais Fofos</b><small>30 desenhos em PDF para imprimir em casa</small></span>
 <span class="price">R$ 19,90</span>
 </a>
+</div>
+</section>
 
+<section id="jogos">
 <h2>Jogos grátis</h2>
-<a class="card arcade" href="https://mattheusbayer.github.io/arcade-retro/" target="_blank" rel="noopener">
+<a class="card arcade reveal" href="https://mattheusbayer.github.io/arcade-retro/" target="_blank" rel="noopener">
 <span class="ico">🕹️</span>
-<span class="t"><b>Arcade do Bayer</b><small>16 jogos retrô com ranking global, direto no navegador</small></span>
+<span class="t"><span class="badge">🏆 Ranking global</span><b>Arcade do Bayer</b><small>16 jogos retrô com ranking global, direto no navegador</small></span>
 <span class="price">Jogar</span>
 </a>
-<div class="game">
+<div class="game reveal">
 <span class="ico">🐍</span>
 <span class="t"><b>Snake Neon</b></span>
 <a class="btn play" href="https://mattheusbayer.github.io/snake-neon/" target="_blank" rel="noopener">▶ Jogar</a>
 <a class="btn apk" href="https://github.com/mattheusbayer/snake-neon/releases/download/v1.0/snake-neon.apk">APK</a>
 </div>
-<div class="game">
+<div class="game reveal">
 <span class="ico">🚀</span>
 <span class="t"><b>Flappy Robô</b></span>
 <a class="btn play" href="https://mattheusbayer.github.io/flappy-robo/" target="_blank" rel="noopener">▶ Jogar</a>
 <a class="btn apk" href="https://github.com/mattheusbayer/flappy-robo/releases/download/v1.0/flappy-robo.apk">APK</a>
 </div>
-<div class="game">
+<div class="game reveal">
 <span class="ico">🔢</span>
 <span class="t"><b>2048</b></span>
 <a class="btn play" href="https://mattheusbayer.github.io/jogo-2048/" target="_blank" rel="noopener">▶ Jogar</a>
 <a class="btn apk" href="https://github.com/mattheusbayer/jogo-2048/releases/download/v1.0/jogo-2048.apk">APK</a>
 </div>
-<div class="game">
+<div class="game reveal">
 <span class="ico">❓</span>
 <span class="t"><b>Quiz de Tecnologia</b></span>
 <a class="btn play" href="https://mattheusbayer.github.io/quiz-tecnologia-robotica/" target="_blank" rel="noopener">▶ Jogar</a>
 <a class="btn apk" href="https://github.com/mattheusbayer/quiz-tecnologia-robotica/releases/download/v1.0/quiz-tecnologia.apk">APK</a>
 </div>
+</section>
 
+<section id="artigos">
 <h2>Artigos científicos</h2>
 <p class="note">Publicações abertas com DOI, em sites acessíveis com narração por voz.</p>
-<a class="card" href="https://mattheusbayer.github.io/artigo-saude-mental-escolar/" target="_blank" rel="noopener">
+<a class="card reveal" href="https://mattheusbayer.github.io/artigo-saude-mental-escolar/" target="_blank" rel="noopener">
 <span class="ico">🧠</span>
 <span class="t"><b>Robótica e saúde mental escolar</b></span>
 <span class="arrow">›</span>
 </a>
-<a class="card" href="https://mattheusbayer.github.io/artigo-acessibilidade-digital/" target="_blank" rel="noopener">
+<a class="card reveal" href="https://mattheusbayer.github.io/artigo-acessibilidade-digital/" target="_blank" rel="noopener">
 <span class="ico">♿</span>
 <span class="t"><b>Acessibilidade digital</b></span>
 <span class="arrow">›</span>
 </a>
-<a class="card" href="https://mattheusbayer.github.io/artigo-ia-sala-de-aula/" target="_blank" rel="noopener">
+<a class="card reveal" href="https://mattheusbayer.github.io/artigo-ia-sala-de-aula/" target="_blank" rel="noopener">
 <span class="ico">🤖</span>
 <span class="t"><b>IA na sala de aula</b></span>
 <span class="arrow">›</span>
 </a>
+</section>
 
+<section id="contato">
 <h2>Contatos e perfis</h2>
 <div class="grid">
-<a class="card" href="https://github.com/mattheusbayer" target="_blank" rel="noopener">
+<a class="card reveal" href="https://github.com/mattheusbayer" target="_blank" rel="noopener">
 <span class="ico">💻</span>
 <span class="t"><b>GitHub</b><small>Projetos e código dos jogos</small></span>
 </a>
-<a class="card" href="https://www.linkedin.com/in/matheus-bayer-da-silva-olszewski-915447232/" target="_blank" rel="noopener">
+<a class="card reveal" href="https://www.linkedin.com/in/matheus-bayer-da-silva-olszewski-915447232/" target="_blank" rel="noopener">
 <span class="ico">💼</span>
 <span class="t"><b>LinkedIn</b><small>Perfil profissional</small></span>
 </a>
-<a class="card" href="https://www.instagram.com/bayer.digital/" target="_blank" rel="noopener">
+<a class="card reveal" href="https://www.instagram.com/bayer.digital/" target="_blank" rel="noopener">
 <span class="ico">📸</span>
 <span class="t"><b>@bayer.digital</b><small>Tecnologia e robótica</small></span>
 </a>
+<div class="mailrow reveal">
 <a class="card" href="mailto:matheusbayer04@gmail.com">
 <span class="ico">✉️</span>
 <span class="t"><b>E-mail</b><small>matheusbayer04@gmail.com</small></span>
 </a>
+<button class="copy" id="copiar-email" type="button" aria-label="Copiar endereço de e-mail">Copiar</button>
 </div>
+</div>
+</section>
+
+<footer>Feito com código em Ibaiti-PR 🇧🇷</footer>
 </main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><style>.reveal{opacity:1;transform:none}#compartilhar,#copiar-email{display:none}</style></noscript>
+<script>
+(function(){
+"use strict";
+var reduz=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var toast=document.getElementById("toast"),toastT=null;
+function avisa(msg){if(!toast)return;toast.textContent=msg;toast.classList.add("show");clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove("show")},2600)}
+function copia(texto,msg){
+  function ok(){avisa(msg)}
+  function falha(){avisa(texto)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(texto).then(ok,falha)}
+  else{var ta=document.createElement("textarea");ta.value=texto;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");ok()}catch(e){falha()}ta.remove()}
+}
+/* Compartilhar (Web Share API + fallback copiar link) */
+var btnShare=document.getElementById("compartilhar");
+if(btnShare)btnShare.addEventListener("click",function(){
+  var dados={title:"Matheus Bayer — Links",text:"Produtos, jogos retrô grátis, artigos e contatos do Matheus Bayer",url:location.href};
+  if(navigator.share){navigator.share(dados).catch(function(){})}
+  else copia(location.href,"Link copiado! 📋");
+});
+var btnCopy=document.getElementById("copiar-email");
+if(btnCopy)btnCopy.addEventListener("click",function(){copia("matheusbayer04@gmail.com","E-mail copiado! ✉️")});
+/* Entrada suave das seções, uma vez só */
+var els=document.querySelectorAll(".reveal");
+if(reduz||!("IntersectionObserver" in window)){els.forEach(function(el){el.classList.add("in")})}
+else{
+  var io=new IntersectionObserver(function(ent){ent.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+  els.forEach(function(el){io.observe(el)});
+}
+/* Atalho ativo conforme a seção visível */
+var linksNav=document.querySelectorAll("nav.atalhos a");
+if("IntersectionObserver" in window&&linksNav.length){
+  var mapa={};linksNav.forEach(function(a){mapa[a.getAttribute("href").slice(1)]=a});
+  var io2=new IntersectionObserver(function(ent){ent.forEach(function(e){
+    if(e.isIntersecting&&mapa[e.target.id]){linksNav.forEach(function(a){a.classList.remove("ativo")});mapa[e.target.id].classList.add("ativo")}
+  })},{rootMargin:"-30% 0px -55% 0px"});
+  ["produtos","jogos","artigos","contato"].forEach(function(id){var s=document.getElementById(id);if(s)io2.observe(s)});
+}
+/* Spotlight seguindo o cursor (só mouse/trackpad) */
+if(window.matchMedia&&window.matchMedia("(hover:hover) and (pointer:fine)").matches){
+  document.querySelectorAll("a.card").forEach(function(c){
+    c.addEventListener("pointermove",function(ev){
+      var r=c.getBoundingClientRect();
+      c.style.setProperty("--mx",((ev.clientX-r.left)/r.width*100)+"%");
+      c.style.setProperty("--my",((ev.clientY-r.top)/r.height*100)+"%");
+    });
+  });
+}
+/* Fundo circuito leve: nós acendem perto do toque/cursor */
+var cv=document.getElementById("circuito");
+var saveData=navigator.connection&&navigator.connection.saveData;
+if(cv&&!reduz&&!saveData){
+  var ctx=cv.getContext("2d"),nos=[],W=0,H=0,px=-999,py=-999,rodando=true,ultimo=0;
+  function monta(){
+    var dpr=Math.min(window.devicePixelRatio||1,1.5);
+    W=window.innerWidth;H=window.innerHeight;
+    cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+"px";cv.style.height=H+"px";
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    nos=[];var n=Math.min(34,Math.max(14,Math.floor(W/38)));
+    for(var i=0;i<n;i++)nos.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.22,vy:(Math.random()-.5)*.22});
+  }
+  function quadro(t){
+    if(!rodando)return;
+    requestAnimationFrame(quadro);
+    if(t-ultimo<33)return; /* teto ~30fps */
+    ultimo=t;
+    ctx.clearRect(0,0,W,H);
+    var i,j,a,b,dx,dy,d;
+    for(i=0;i<nos.length;i++){a=nos[i];a.x+=a.vx;a.y+=a.vy;
+      if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;}
+    ctx.lineWidth=1;
+    for(i=0;i<nos.length;i++)for(j=i+1;j<nos.length;j++){
+      a=nos[i];b=nos[j];dx=a.x-b.x;dy=a.y-b.y;d=dx*dx+dy*dy;
+      if(d<12100){ctx.strokeStyle="rgba(56,189,248,"+(0.16*(1-d/12100))+")";
+        ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}
+    }
+    for(i=0;i<nos.length;i++){a=nos[i];dx=a.x-px;dy=a.y-py;d=Math.sqrt(dx*dx+dy*dy);
+      var perto=d<150;
+      ctx.fillStyle=perto?"rgba(125,211,252,.95)":"rgba(125,211,252,.4)";
+      ctx.beginPath();ctx.arc(a.x,a.y,perto?2.6:1.6,0,6.2832);ctx.fill();
+      if(perto){ctx.strokeStyle="rgba(125,211,252,"+(0.35*(1-d/150))+")";
+        ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(px,py);ctx.stroke();}
+    }
+  }
+  monta();requestAnimationFrame(quadro);
+  var rT=null;
+  window.addEventListener("resize",function(){clearTimeout(rT);rT=setTimeout(monta,180)},{passive:true});
+  window.addEventListener("pointermove",function(e){px=e.clientX;py=e.clientY},{passive:true});
+  window.addEventListener("pointerdown",function(e){px=e.clientX;py=e.clientY},{passive:true});
+  document.addEventListener("visibilitychange",function(){
+    rodando=!document.hidden;
+    if(rodando)requestAnimationFrame(quadro);
+  });
+}else if(cv){cv.remove()}
+})();
+</script>
 </body>
 </html>
