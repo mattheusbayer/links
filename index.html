@@ -190,11 +190,12 @@ a.whats .ico{color:#fff}
 <img src="img/hero.webp" alt="Ilustração original: professor em frente a robô holográfico, placa Arduino, código Python e controle de jogo" width="1280" height="609" fetchpriority="high" decoding="async">
 <figcaption class="hero-txt"><span class="kicker">Robótica · IA · Programação · Jogos</span>
 <p>Tecnologia que se aprende fazendo.</p>
-<small>Jogos com ranking global, artigos científicos e contatos — tudo num lugar só.</small></figcaption>
+<small>Plataformas, jogos com ranking global, artigos científicos e contatos — tudo num lugar só.</small></figcaption>
 </figure>
 
 
 <nav class="atalhos" aria-label="Ir para a seção">
+<a href="#plataformas">Plataformas</a>
 <a href="#jogos">Jogos</a>
 <a href="#artigos">Artigos</a>
 <a href="#contato">Contato</a>
@@ -204,6 +205,20 @@ a.whats .ico{color:#fff}
 <a class="card whats reveal" href="https://wa.me/5543998245660?text=Ol%C3%A1%20Matheus!%20Vim%20pelo%20seu%20link%20da%20bio." target="_blank" rel="noopener">
 <span class="ico"><svg aria-hidden="true"><use href="#i-chat"/></svg></span>
 <span class="t"><b>Falar comigo no WhatsApp</b><small>(43) 99824-5660</small></span>
+<span class="arrow"><svg aria-hidden="true"><use href="#i-chev"/></svg></span>
+</a>
+</section>
+
+<section id="plataformas">
+<h2>Plataformas</h2>
+<a class="card arcade reveal" href="https://mattheusbayer.github.io/mbdso-studio/" target="_blank" rel="noopener">
+<span class="ico"><svg aria-hidden="true"><use href="#i-camera"/></svg></span>
+<span class="t"><span class="badge"><svg aria-hidden="true"><use href="#i-spark"/></svg>5 gravações grátis</span><b>MBDSO Studio</b><small>Grave suas aulas como um estúdio: tela, webcam, slides e microfone, direto do navegador. Vitalício promocional R$ 29,90 até 20/01/2027.</small></span>
+<span class="price">Testar</span>
+</a>
+<a class="card reveal" href="https://mattheusbayer.github.io/links/bayer-digital/">
+<span class="ico"><svg aria-hidden="true"><use href="#i-instagram"/></svg></span>
+<span class="t"><b>Ofertas na Bayer Digital</b><small>Planos do MBDSO Studio e contato da Bayer Digital</small></span>
 <span class="arrow"><svg aria-hidden="true"><use href="#i-chev"/></svg></span>
 </a>
 </section>
@@ -325,7 +340,7 @@ if("IntersectionObserver" in window&&linksNav.length){
   var io2=new IntersectionObserver(function(ent){ent.forEach(function(e){
     if(e.isIntersecting&&mapa[e.target.id]){linksNav.forEach(function(a){a.classList.remove("ativo")});mapa[e.target.id].classList.add("ativo")}
   })},{rootMargin:"-30% 0px -55% 0px"});
-  ["jogos","artigos","contato"].forEach(function(id){var s=document.getElementById(id);if(s)io2.observe(s)});
+  ["plataformas","jogos","artigos","contato"].forEach(function(id){var s=document.getElementById(id);if(s)io2.observe(s)});
 }
 /* Spotlight seguindo o cursor (só mouse/trackpad) */
 if(window.matchMedia&&window.matchMedia("(hover:hover) and (pointer:fine)").matches){
